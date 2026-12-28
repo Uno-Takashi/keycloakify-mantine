@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## Unreleased
 
+### Changed
+
+- The names of the jars say the major version of Mantine: `keycloakify-mantine9-for-keycloak-26.jar` and
+  `keycloakify-mantine9-for-keycloak-22-to-25.jar`. The theme's name in Keycloak stays the same.
+- `docs/versioning.md` says what the version number means and which major versions of Mantine are supported.
+
 ## [0.1.0] - 2026-12-29
 
 The first release.

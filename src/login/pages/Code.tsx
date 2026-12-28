@@ -3,7 +3,7 @@
  * prevented it, for clients that cannot receive a redirect.
  */
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
-import { Stack, Text, TextInput } from "../ui";
+import { Stack, Text, TextInput } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function Code(props: PageProps<"code.ftl">) {

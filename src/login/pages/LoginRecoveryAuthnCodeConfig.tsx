@@ -4,7 +4,7 @@
  */
 import { useScript } from "keycloakify/login/pages/LoginRecoveryAuthnCodeConfig.useScript";
 import { useState } from "react";
-import { Alert, Button, Checkbox, ItemList, Stack } from "../ui";
+import { Alert, Button, Checkbox, ItemList, Stack } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginRecoveryAuthnCodeConfig(

@@ -2,7 +2,7 @@
  * An account with the same e-mail already exists (login-idp-link-confirm.ftl): shown after signing in
  * with an identity provider, to review the profile or to link the provider to the existing account.
  */
-import { Button, Stack } from "../ui";
+import { Button, Stack } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginIdpLinkConfirm(props: PageProps<"login-idp-link-confirm.ftl">) {

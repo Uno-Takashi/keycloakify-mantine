@@ -3,7 +3,7 @@
  * factor when the user chooses to sign in with a recovery code.
  */
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
-import { Button, Field, Stack, TextInput } from "../ui";
+import { Button, Field, Stack, TextInput } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginRecoveryAuthnCodeInput(props: PageProps<"login-recovery-authn-code-input.ftl">) {

@@ -2,11 +2,11 @@
 
 Every page of the login theme lives in `src/login/pages/<Name>.tsx` and replaces the page of the same name in
 Keycloakify's default theme (`node_modules/keycloakify/src/login/pages/<Name>.tsx`, the _original_). The pages are
-shared, byte for byte, by every theme of this family; only `src/login/ui/` differs between component libraries.
+shared, byte for byte, by every theme of this family; only `kits/` differs between component libraries.
 
 ## What a page may import
 
-- `../ui` — the components of the UI contract (`src/login/ui-contract.ts`). This is the only source of visual
+- `#ui` — the components of the UI contract (`src/login/ui-contract.ts`). This is the only source of visual
   components. A page never imports the component library, never writes a `className` of the library, and has no
   stylesheet of its own.
 - `./PageProps`, `../components/*`, `../UserProfileFormFieldsProps`, and types from `../ui-contract`.

@@ -13,18 +13,7 @@ import { Fragment, useEffect } from "react";
 import type { I18n } from "./i18n";
 import type { DataAttributes } from "./ui-contract";
 import type { UserProfileFormFieldsProps } from "./UserProfileFormFieldsProps";
-import {
-    Button,
-    Checkbox,
-    Field,
-    PasswordInput,
-    Radio,
-    Select,
-    Stack,
-    Text,
-    Textarea,
-    TextInput
-} from "./ui";
+import { Button, Checkbox, Field, PasswordInput, Radio, Select, Stack, Text, Textarea, TextInput } from "#ui";
 
 export default function UserProfileFormFields(props: UserProfileFormFieldsProps) {
     const {

@@ -1,10 +1,12 @@
 import react from "@vitejs/plugin-react";
 import { keycloakify } from "keycloakify/vite-plugin";
 import { defineConfig } from "vite";
+import { kitAlias } from "./kits/kit.ts";
 import { settingNames } from "./src/login/settings.ts";
 
 // https://vite.dev/config/
 export default defineConfig({
+    resolve: { alias: kitAlias },
     // The jar contains other people's code: their licences go with it.
     build: { license: { fileName: "third-party-licenses.md" } },
     plugins: [

@@ -1,5 +1,5 @@
 import { Anchor, Code, Text as MantineText, Title } from "@mantine/core";
-import type { CodeBlockProps, HeadingProps, LinkProps, TextProps } from "../ui-contract";
+import type { CodeBlockProps, HeadingProps, LinkProps, TextProps } from "../../src/login/ui-contract";
 
 /** The page is a small card: a first-level heading as large as Mantine's `h1` would not fit. */
 const headingSizes = { 1: "h3", 2: "h4", 3: "h5" } as const;

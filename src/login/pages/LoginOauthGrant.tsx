@@ -2,7 +2,7 @@
  * Consent to what an application asks for (login-oauth-grant.ftl), shown when the client
  * requires consent and the user has not yet granted the requested scopes.
  */
-import { Button, Heading, ItemList, Link, Stack, Text } from "../ui";
+import { Button, Heading, ItemList, Link, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginOauthGrant(props: PageProps<"login-oauth-grant.ftl">) {

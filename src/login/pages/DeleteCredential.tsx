@@ -2,7 +2,7 @@
  * "Delete this credential?" (delete-credential.ftl): shown when the person removes one of their
  * credentials (a one-time code device, a passkey, ...) from the account console.
  */
-import { Button, Stack, Text } from "../ui";
+import { Button, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function DeleteCredential(props: PageProps<"delete-credential.ftl">) {

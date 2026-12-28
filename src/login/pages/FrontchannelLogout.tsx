@@ -3,7 +3,7 @@
  * (frontchannel-logout.ftl): each one is called in a hidden frame, then the user goes on.
  */
 import { useEffect, useState } from "react";
-import { ItemList, LinkButton, Stack, Text } from "../ui";
+import { ItemList, LinkButton, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function FrontchannelLogout(props: PageProps<"frontchannel-logout.ftl">) {

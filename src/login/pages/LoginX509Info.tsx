@@ -2,7 +2,7 @@
  * The client certificate Keycloak received (login-x509-info.ftl): shown when signing in with an
  * X.509 certificate, to continue as the user of the certificate or to ignore it.
  */
-import { Button, DescriptionList, Stack } from "../ui";
+import { Button, DescriptionList, Stack } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginX509Info(props: PageProps<"login-x509-info.ftl">) {

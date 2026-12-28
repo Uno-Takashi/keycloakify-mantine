@@ -12,13 +12,13 @@ data, and a page is not done before that test passes.
 ### II. One Door to the Component Library
 
 Pages, the template and the user profile form know only the UI contract (`src/login/ui-contract.ts`). The component
-library is imported in `src/login/ui/` and nowhere else; an automated test enforces it. Everything outside
-`src/login/ui/` is shared, byte for byte, with the sister themes built on other component libraries, so a fix
+library is imported in its kit (a folder in `kits/`) and nowhere else; an automated test enforces it. Everything outside
+`kits/` is shared, byte for byte, with the sister themes built on other component libraries, so a fix
 there belongs in all of them.
 
 ### III. Mantine First
 
-Inside `src/login/ui/`, components are Mantine's own, used as its documentation describes. Colours, radii,
+Inside a kit, components are Mantine's own, used as its documentation describes. Colours, radii,
 spacing and fonts come from Mantine's theme and its CSS variables, so the dark scheme and a changed primary colour
 keep working. Custom CSS is written only for the layout of the page around the card.
 
@@ -40,6 +40,12 @@ What an administrator may reasonably want to change (colour, radius, logo, layou
 environment variable of the Keycloak server, documented in `docs/configuration.md`. A value that is not
 understood is ignored: a typing mistake never breaks the login page.
 
+### VII. Its Own Version Number
+
+The theme follows Semantic Versioning with its own number, never the component library's. Each major version of the
+library is a kit in `kits/` with its own jars, and all kits share the pages. The newest major version and the one before
+it are supported; adding one is a minor version of the theme, removing one a major version (`docs/versioning.md`).
+
 ## Technology Constraints
 
 - Keycloakify 11 on React, Vite and TypeScript, at their latest stable versions; pnpm.
@@ -55,7 +61,7 @@ understood is ignored: a typing mistake never breaks the login page.
 - Specifications live in `specs/` (Spec Kit). GitHub Flow with small pull requests; pictures of a visual change
   are attached to its pull request.
 - Gates before a change is done: `pnpm typecheck`, `pnpm lint`, `pnpm format:check`, `pnpm test`, and for changes
-  to pages or `src/login/ui/` also `pnpm test:e2e`.
+  to pages or `kits/` also `pnpm test:e2e`.
 - Every pull request adds its entry under `## Unreleased` in `CHANGELOG.md`.
 
 ## Governance
@@ -63,4 +69,4 @@ understood is ignored: a typing mistake never breaks the login page.
 This constitution takes precedence over other conventions in the repository. Amendments are made in this file with
 a version bump (major: a principle is removed or redefined; minor: one is added; patch: wording).
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-28 | **Last Amended**: 2026-12-28
+**Version**: 1.1.0 | **Ratified**: 2026-12-28 | **Last Amended**: 2026-12-29

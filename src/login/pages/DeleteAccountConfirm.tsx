@@ -2,7 +2,7 @@
  * "Delete your account?" (delete-account-confirm.ftl): shown when the person asks to delete their
  * own account, from the account console or as an action an application started.
  */
-import { Alert, Button, ItemList, Stack, Text } from "../ui";
+import { Alert, Button, ItemList, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function DeleteAccountConfirm(props: PageProps<"delete-account-confirm.ftl">) {

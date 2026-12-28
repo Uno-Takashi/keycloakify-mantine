@@ -1,5 +1,5 @@
 import { Box, Group } from "@mantine/core";
-import type { PageShellProps } from "../ui-contract";
+import type { PageShellProps } from "../../src/login/ui-contract";
 
 export function PageShell(props: PageShellProps) {
     const { settings, brand, toolbar, children } = props;

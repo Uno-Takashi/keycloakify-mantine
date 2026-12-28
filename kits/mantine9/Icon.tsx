@@ -22,7 +22,7 @@ import {
     IconX
 } from "@tabler/icons-react";
 import type { TablerIcon } from "@tabler/icons-react";
-import type { IconName, IconProps } from "../ui-contract";
+import type { IconName, IconProps } from "../../src/login/ui-contract";
 
 const icons: Record<IconName, TablerIcon> = {
     check: IconCheck,

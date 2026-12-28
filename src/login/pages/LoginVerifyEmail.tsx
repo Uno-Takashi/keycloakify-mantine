@@ -2,7 +2,7 @@
  * "Verify your email address" (login-verify-email.ftl), shown after Keycloak sent the
  * verification email, with a link to send it again.
  */
-import { Link, Text } from "../ui";
+import { Link, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginVerifyEmail(props: PageProps<"login-verify-email.ftl">) {

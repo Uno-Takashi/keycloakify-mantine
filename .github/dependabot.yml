@@ -15,6 +15,16 @@ updates:
       groups:
           storybook: { patterns: ["storybook", "@storybook/*"] }
           oxc: { patterns: ["oxlint", "oxfmt"] }
+      # A new major version of the component library is a new kit, not an update (docs/versioning.md). The list is the
+      # same in every theme of the family.
+      ignore:
+          - { dependency-name: "antd", update-types: ["version-update:semver-major"] }
+          - { dependency-name: "@ant-design/*", update-types: ["version-update:semver-major"] }
+          - { dependency-name: "@mantine/*", update-types: ["version-update:semver-major"] }
+          - { dependency-name: "bootstrap", update-types: ["version-update:semver-major"] }
+          - { dependency-name: "@chakra-ui/*", update-types: ["version-update:semver-major"] }
+          - { dependency-name: "daisyui", update-types: ["version-update:semver-major"] }
+          - { dependency-name: "basecoat-css", update-types: ["version-update:semver-major"] }
     - package-ecosystem: devcontainers
       directory: /
       schedule: { interval: monthly }

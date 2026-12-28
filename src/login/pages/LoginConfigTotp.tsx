@@ -3,7 +3,7 @@
  * add a one-time code as second factor.
  */
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
-import { Button, Checkbox, CodeBlock, Field, ItemList, Link, Stack, Text, TextInput } from "../ui";
+import { Button, Checkbox, CodeBlock, Field, ItemList, Link, Stack, Text, TextInput } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginConfigTotp(props: PageProps<"login-config-totp.ftl">) {

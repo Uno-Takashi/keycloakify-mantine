@@ -1,8 +1,8 @@
 /**
  * The contract between the pages and the component library.
  *
- * Pages, the template and the user profile form only import from `./ui`, and `./ui` must export
- * one component for every key of `UiKit`. Nothing outside `./ui` imports the component library,
+ * Pages, the template and the user profile form only import from `#ui`, a folder in `kits/`, and it must export
+ * one component for every key of `UiKit`. Nothing outside `kits/` imports the component library,
  * so the same pages work with any library that implements this contract.
  */
 import type {

@@ -4,7 +4,7 @@
  */
 import { useRef, useState } from "react";
 import type { MouseEvent } from "react";
-import { ChoiceButton, Stack } from "../ui";
+import { ChoiceButton, Stack } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function SelectOrganization(props: PageProps<"select-organization.ftl">) {

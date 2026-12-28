@@ -1,5 +1,10 @@
 import { ActionIcon, Button as MantineButton, Text } from "@mantine/core";
-import type { ButtonProps, ChoiceButtonProps, IconButtonProps, LinkButtonProps } from "../ui-contract";
+import type {
+    ButtonProps,
+    ChoiceButtonProps,
+    IconButtonProps,
+    LinkButtonProps
+} from "../../src/login/ui-contract";
 import { Icon } from "./Icon";
 
 /** Both get rules in `shell.css`: a long text wraps instead of being cut. */

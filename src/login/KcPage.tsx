@@ -6,7 +6,7 @@ import type { KcContext } from "./KcContext";
 import { readThemeSettings } from "./settings";
 import Template from "./Template";
 import { ThemeContext } from "./theme-context";
-import { ThemeRoot } from "./ui";
+import { ThemeRoot } from "#ui";
 import UserProfileFormFields from "./UserProfileFormFields";
 
 const Code = lazy(() => import("./pages/Code"));

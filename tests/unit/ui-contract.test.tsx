@@ -20,7 +20,7 @@ import {
     Select,
     TextInput,
     ThemeRoot
-} from "../../src/login/ui";
+} from "#ui";
 import { readThemeSettings } from "../../src/login/settings";
 
 function renderInTheme(children: ReactNode) {

@@ -1,6 +1,6 @@
 import { DirectionProvider, MantineProvider } from "@mantine/core";
 import { useMemo } from "react";
-import type { ThemeRootProps } from "../ui-contract";
+import type { ThemeRootProps } from "../../src/login/ui-contract";
 import { buildTheme, resolveCssVariables } from "./theme";
 // Mantine's styles in a cascade layer: the few rules of `shell.css` win without a fight
 // over specificity or the order of the stylesheets.

@@ -23,5 +23,13 @@
         "noFallthroughCasesInSwitch": true,
         "noUncheckedIndexedAccess": true
     },
-    "include": ["src", "tests", "vite.config.ts", "vitest.config.ts", "playwright.config.ts", ".storybook"]
+    "include": [
+        "src",
+        "kits",
+        "tests",
+        "vite.config.ts",
+        "vitest.config.ts",
+        "playwright.config.ts",
+        ".storybook"
+    ]
 }

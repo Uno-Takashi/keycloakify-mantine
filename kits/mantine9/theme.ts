@@ -1,6 +1,6 @@
 import { createTheme, darken, lighten } from "@mantine/core";
 import type { CSSVariablesResolver, MantineColorsTuple, MantineThemeOverride } from "@mantine/core";
-import type { ThemeSettings } from "../ui-contract";
+import type { ThemeSettings } from "../../src/login/ui-contract";
 
 /** The name of the administrator's colour among Mantine's colours. */
 const customColor = "brand";

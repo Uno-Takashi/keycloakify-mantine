@@ -4,7 +4,7 @@
  */
 import { useScript } from "keycloakify/login/pages/LoginPasskeysConditionalAuthenticate.useScript";
 import { Fragment } from "react";
-import { Button, Field, Icon, Link, Stack, Text, TextInput } from "../ui";
+import { Button, Field, Icon, Link, Stack, Text, TextInput } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginPasskeysConditionalAuthenticate(

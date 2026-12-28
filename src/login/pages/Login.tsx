@@ -7,7 +7,7 @@ import { useScript } from "keycloakify/login/pages/Login.useScript";
 import { useState } from "react";
 import { PasskeyLogin } from "../components/PasskeyLogin";
 import { SocialProviders } from "../components/SocialProviders";
-import { Button, Checkbox, Field, Link, PasswordInput, Stack, Text, TextInput } from "../ui";
+import { Button, Checkbox, Field, Link, PasswordInput, Stack, Text, TextInput } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function Login(props: PageProps<"login.ftl">) {

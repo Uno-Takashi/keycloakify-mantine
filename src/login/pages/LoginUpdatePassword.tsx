@@ -3,7 +3,7 @@
  * has expired or when an application asks for the change.
  */
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
-import { Button, Checkbox, Field, PasswordInput, Stack } from "../ui";
+import { Button, Checkbox, Field, PasswordInput, Stack } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginUpdatePassword(props: PageProps<"login-update-password.ftl">) {

@@ -1,12 +1,17 @@
 # Contract: how a component library is plugged in
 
-`src/login/ui/` implements `src/login/ui-contract.ts` with one component library. It is the only folder that
-differs between the themes of the family; a theme for another library is this repository with another
-`src/login/ui/`, and the handful of files listed under "What else names the library".
+A kit is a folder in `kits/` that implements `src/login/ui-contract.ts` with one major version of a component library.
+`kits/` is the only folder that differs between the themes of the family; a theme for another library is this repository
+with another kit, and the handful of files listed under "What else names the library". Several major versions of the same
+library are several kits in one repository, see [versioning.md](../../../docs/versioning.md).
+
+The rest of the theme imports the kit as `#ui`; `kits/kit.ts` says which folder that is. A kit is a package of its own
+(pnpm workspace) with the library in its own `package.json`, so that two major versions do not meet. React comes from
+the catalog in `pnpm-workspace.yaml`: there must be one React only.
 
 ## Rules
 
-1. `src/login/ui/index.ts` exports one component per key of `UiKit`, and `export const uiKit: UiKit = {...}` so
+1. `index.ts` exports one component per key of `UiKit`, and `export const uiKit: UiKit = {...}` so
    that a missing component or a wrong prop is a compile error.
 2. Components are the library's own, used as its documentation shows. Custom CSS is for the layout of the page
    around the card (`shell.css`) and for gaps the library leaves. Colours, radii, spacing and fonts are the
@@ -15,7 +20,7 @@ differs between the themes of the family; a theme for another library is this re
    (a provider, CSS variables, a `data-` attribute or class on `<html>`). It resets the browser's body margin.
    A custom primary colour needs a readable text colour on it, and usually a lighter variant for links in the
    dark scheme.
-4. Nothing in `ui/` reads `kcContext`, calls `msg` or knows a page.
+4. Nothing in a kit reads `kcContext`, calls `msg` or knows a page.
 
 ## What every implementation must get right
 
@@ -60,14 +65,14 @@ libraries differ from plain HTML, found while building the Ant Design theme:
 
 ## What else names the library
 
-| File                                                                                                       | What                                                                      |
-| ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| `package.json`                                                                                             | name, description, dependencies                                           |
-| `vite.config.ts`                                                                                           | `themeName`, and plugins the library needs                                |
-| `tests/library.ts`                                                                                         | name, theme name, packages only `ui/` may import, contrast of the palette |
-| `README.md`, `docs/limits.md`, `docs/compatibility.md`, `docs/configuration.md` (defaults), `CHANGELOG.md` | text                                                                      |
-| `.specify/memory/constitution.md` (principle III), `specs/001-login-theme/spec.md`, `research.md`          | text                                                                      |
-| `.devcontainer/devcontainer.json`                                                                          | names of the container and volumes                                        |
+| File                                                                                                       | What                                                                                     |
+| ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `package.json`                                                                                             | name, description, `#ui`                                                                 |
+| `vite.config.ts`                                                                                           | `themeName`, and plugins the library needs                                               |
+| `tests/library.ts`                                                                                         | name, theme name, and for each kit: packages only it may import, contrast of the palette |
+| `README.md`, `docs/limits.md`, `docs/compatibility.md`, `docs/configuration.md` (defaults), `CHANGELOG.md` | text                                                                                     |
+| `.specify/memory/constitution.md` (principle III), `specs/001-login-theme/spec.md`, `research.md`          | text                                                                                     |
+| `.devcontainer/devcontainer.json`                                                                          | names of the container and volumes                                                       |
 
 Everything else is the same file in every theme. Compare with `git hash-object <file>`.
 
