@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# Written by Keycloakify and by scripts/sync-stories.mjs.
+src/kc.gen.tsx linguist-generated
+src/login/pages/*.stories.tsx linguist-generated
+pnpm-lock.yaml linguist-generated

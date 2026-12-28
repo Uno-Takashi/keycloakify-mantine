@@ -1,0 +1,43 @@
+{
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "plugins": ["typescript", "unicorn", "oxc", "react", "jsx-a11y", "import", "vitest"],
+    "categories": {
+        "correctness": "error",
+        "suspicious": "error",
+        "perf": "error"
+    },
+    "env": {
+        "browser": true,
+        "es2024": true
+    },
+    "rules": {
+        "eqeqeq": "error",
+        "no-console": "error",
+        "react/react-in-jsx-scope": "off",
+        "react/rules-of-hooks": "error",
+        "react/exhaustive-deps": "error",
+        "typescript/no-explicit-any": "error",
+        "typescript/no-non-null-assertion": "error",
+        "typescript/consistent-type-imports": "error",
+        "import/no-cycle": "error",
+        "import/no-default-export": "off",
+        "import/no-unassigned-import": ["error", { "allow": ["**/*.css"] }],
+        "jsx-a11y/no-autofocus": "off"
+    },
+    "overrides": [
+        {
+            // Steps of a test, and waiting for a server, happen one after the other.
+            "files": ["tests/**", "scripts/**"],
+            "rules": { "no-await-in-loop": "off" }
+        }
+    ],
+    // The stories are copies of Keycloakify's (scripts/sync-stories.mjs) and are not edited.
+    "ignorePatterns": [
+        "dist",
+        "dist_keycloak",
+        "storybook-static",
+        "src/kc.gen.tsx",
+        "src/login/pages/*.stories.tsx",
+        "tests/tmp"
+    ]
+}

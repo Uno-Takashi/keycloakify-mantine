@@ -1,0 +1,18 @@
+{
+    "$schema": "./node_modules/oxfmt/configuration_schema.json",
+    "printWidth": 110,
+    "tabWidth": 4,
+    "trailingComma": "none",
+    "arrowParens": "avoid",
+    "ignorePatterns": [
+        "dist",
+        "dist_keycloak",
+        "storybook-static",
+        "src/kc.gen.tsx",
+        "pnpm-lock.yaml",
+        ".specify",
+        ".claude",
+        "specs/**/checklists",
+        "CHANGELOG.md"
+    ]
+}

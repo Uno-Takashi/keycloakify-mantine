@@ -1,0 +1,22 @@
+node_modules
+.pnpm-store
+
+# Build output
+/dist
+/dist_keycloak
+/storybook-static
+*.tsbuildinfo
+
+# Keycloakify's local Keycloak (npx keycloakify start-keycloak)
+/.keycloakify
+
+# Tests
+/coverage
+/test-results
+/playwright-report
+/tests/tmp
+/artifacts
+
+.vscode
+.DS_Store
+*.log

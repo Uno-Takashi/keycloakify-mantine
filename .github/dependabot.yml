@@ -1,0 +1,22 @@
+version: 2
+
+# cooldown: a version becomes an update candidate only a day after it is published.
+updates:
+    - package-ecosystem: github-actions
+      directory: /
+      schedule: { interval: monthly }
+      cooldown: { default-days: 1 }
+      commit-message: { prefix: ci }
+    - package-ecosystem: npm
+      directory: /
+      schedule: { interval: monthly }
+      cooldown: { default-days: 1 }
+      commit-message: { prefix: build }
+      groups:
+          storybook: { patterns: ["storybook", "@storybook/*"] }
+          oxc: { patterns: ["oxlint", "oxfmt"] }
+    - package-ecosystem: devcontainers
+      directory: /
+      schedule: { interval: monthly }
+      cooldown: { default-days: 1 }
+      commit-message: { prefix: build }
