@@ -14,7 +14,7 @@ behaviour is tested in a real Keycloak in three browsers.
 - **Dependencies**: Keycloakify 11.16, Mantine 9.9 (core and hooks), Tabler Icons 3, Simple Icons 16
 - **Build**: Vite 8, pnpm 12; the jar is packed by Keycloakify with Maven
 - **Checks**: oxlint 1.99, oxfmt 0.84, Vitest 5 (jsdom), Playwright 1.66 with axe, Storybook 11
-- **Target**: Keycloak 26.8 (jar for 22 to 25 is built, not tested); Chromium, Firefox, WebKit
+- **Target**: Keycloak 26.8, and 22 to 25 with a second jar; Chromium, Firefox, WebKit
 - **Constraints**: no stylesheet of the default theme; forms posted by the browser; no ESLint, no Prettier
 
 ## Constitution Check

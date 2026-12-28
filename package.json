@@ -1,6 +1,6 @@
 {
     "name": "keycloakify-mantine",
-    "version": "0.0.0",
+    "version": "0.1.0",
     "private": true,
     "description": "Keycloak login theme built with Mantine and Keycloakify",
     "license": "MIT",
@@ -17,7 +17,7 @@
         "format:check": "oxfmt --check",
         "test": "vitest run",
         "test:e2e": "playwright test",
-        "sync-stories": "node scripts/sync-stories.mjs",
+        "sync-stories": "node scripts/sync-stories.mjs && oxfmt src/login/pages",
         "check": "pnpm run typecheck && pnpm run lint && pnpm run format:check && pnpm run test",
         "screenshots": "node scripts/screenshots.mjs"
     },

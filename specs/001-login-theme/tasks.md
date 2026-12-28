@@ -38,5 +38,6 @@
 - [x] T041 CI workflow (not run yet: no remote repository)
 - [x] T042 Dev Container (not built yet)
 - [x] T043 `contracts/ui-kit.md` for the sister themes
-- [ ] T044 End-to-end tests against Keycloak 22 to 25 with the other jar
-- [ ] T045 GitHub repository, GitHub Pages with Storybook, release with the jars — each needs the owner's OK
+- [x] T044 End-to-end tests against Keycloak 22 to 25 with the other jar
+- [x] T045 GitHub repository and release with the jars
+- [ ] T046 GitHub Pages with Storybook — needs the owner's OK

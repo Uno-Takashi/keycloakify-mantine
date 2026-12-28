@@ -68,3 +68,11 @@ A new page of Keycloakify is a compile error in `KcPage.tsx` until it has a page
 ## A pull request
 
 Small, with its entry under `## Unreleased` in `CHANGELOG.md`, and pictures when the look changes.
+
+## Releasing
+
+1. In a pull request, set `version` in `package.json` and give the entries under `## Unreleased` in `CHANGELOG.md`
+   a heading such as `## [0.2.0] - 2027-01-31`.
+2. Merge it, then push the tag: `git tag v0.2.0 && git push origin v0.2.0`.
+
+`.github/workflows/release.yml` runs every check again on the tag and publishes the jars it tested.

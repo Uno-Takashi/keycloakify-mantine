@@ -34,7 +34,7 @@ export const servers = {
 } satisfies Record<string, Server>;
 
 /** `E2E_KEYCLOAK_IMAGE` chooses another Keycloak version. */
-export const image = process.env["E2E_KEYCLOAK_IMAGE"] ?? "quay.io/keycloak/keycloak:26.8.4";
+export const image = process.env["E2E_KEYCLOAK_IMAGE"] || "quay.io/keycloak/keycloak:26.8.4";
 
 const root = join(import.meta.dirname, "../..");
 
