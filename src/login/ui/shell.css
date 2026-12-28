@@ -1,0 +1,113 @@
+/*
+ * Layout of the page around the card, and the few gaps Mantine leaves.
+ * Colours, radii and spacing are Mantine's variables.
+ */
+.kc-shell {
+    display: flex;
+    min-height: 100vh;
+    min-height: 100dvh;
+    background-color: var(--kc-color-page);
+}
+
+.kc-shell__main {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.kc-shell__toolbar {
+    min-height: calc(3rem * var(--mantine-scale));
+}
+
+.kc-shell__content {
+    width: 100%;
+    max-width: calc(29.5rem * var(--mantine-scale));
+    margin: auto;
+    padding: var(--mantine-spacing-lg) var(--mantine-spacing-md) calc(4rem * var(--mantine-scale));
+}
+
+.kc-shell__brand {
+    line-height: var(--mantine-h3-line-height);
+    overflow-wrap: anywhere;
+}
+
+.kc-shell__brand img {
+    max-width: 100%;
+    max-height: calc(4rem * var(--mantine-scale));
+    vertical-align: middle;
+}
+
+.kc-shell__side {
+    display: none;
+    flex: 1 1 0;
+    background-position: center;
+    background-size: cover;
+}
+
+@media (min-width: 62em) {
+    .kc-shell[data-layout="split"] .kc-shell__side {
+        display: block;
+    }
+}
+
+/* Links in HTML that comes from the server (messages, terms) are not Mantine's `Anchor`. */
+.kc-shell a:where(:not([class])) {
+    color: var(--mantine-color-anchor);
+}
+
+/* An icon in a line of text sits on the middle of the letters, not on the baseline. */
+.kc-icon {
+    flex: none;
+    vertical-align: -0.25em;
+}
+
+/*
+ * Mantine's buttons are one line high and cut a text that does not fit. Keycloak's texts are
+ * translated and some are long: the button grows instead.
+ */
+.kc-button {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    min-height: var(--button-height);
+    padding-block: calc(0.375rem * var(--mantine-scale));
+}
+
+.kc-button:where([data-block]) {
+    display: flex;
+}
+
+.kc-button__label {
+    height: auto;
+    overflow: visible;
+    line-height: var(--mantine-line-height-xs);
+    white-space: normal;
+}
+
+/* A choice has a title and a description, one under the other. */
+.kc-choice {
+    padding-block: var(--mantine-spacing-sm);
+}
+
+.kc-choice__label {
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    line-height: var(--mantine-line-height);
+    text-align: start;
+}
+
+.kc-code {
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+@media print {
+    .kc-shell__toolbar,
+    .kc-shell__side {
+        display: none;
+    }
+}
