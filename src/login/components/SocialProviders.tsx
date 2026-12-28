@@ -1,6 +1,6 @@
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
 import type { I18n } from "../i18n";
-import { Divider, LinkButton, Stack } from "../ui";
+import { Divider, LinkButton, Stack } from "#ui";
 import { BrandIcon, hasBrandIcon } from "./BrandIcon";
 
 type Provider = {

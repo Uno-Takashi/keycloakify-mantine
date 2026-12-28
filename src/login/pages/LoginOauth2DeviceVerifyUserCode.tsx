@@ -2,7 +2,7 @@
  * Entry of the code a device shows (login-oauth2-device-verify-user-code.ftl), the first page
  * of the OAuth 2.0 device authorization grant.
  */
-import { Button, Field, Stack, TextInput } from "../ui";
+import { Button, Field, Stack, TextInput } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginOauth2DeviceVerifyUserCode(

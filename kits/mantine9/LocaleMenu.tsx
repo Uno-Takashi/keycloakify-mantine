@@ -1,5 +1,5 @@
 import { Button, Menu } from "@mantine/core";
-import type { LocaleMenuProps } from "../ui-contract";
+import type { LocaleMenuProps } from "../../src/login/ui-contract";
 import { Icon } from "./Icon";
 
 /** The id of the menu is the id Mantine gives the button that opens it. */

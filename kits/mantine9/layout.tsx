@@ -1,5 +1,5 @@
 import { Box, Divider as MantineDivider, Flex, Paper } from "@mantine/core";
-import type { CardProps, DividerProps, Gap, StackProps } from "../ui-contract";
+import type { CardProps, DividerProps, Gap, StackProps } from "../../src/login/ui-contract";
 
 export function Card(props: CardProps) {
     const { children, footer } = props;

@@ -48,7 +48,7 @@ or is dark.
 
 ### Story 4 — A developer starts their own theme from this one (P3)
 
-A developer clones the repository, changes `src/login/ui/` or a page, sees every state of every page in Storybook,
+A developer clones the repository, changes `kits/` or a page, sees every state of every page in Storybook,
 and builds a jar. The checks tell them when a change breaks what Keycloak relies on.
 
 ### Edge cases

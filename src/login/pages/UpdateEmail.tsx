@@ -4,7 +4,7 @@
  */
 import { useState } from "react";
 import type { UserProfileFormFieldsComponent } from "../UserProfileFormFieldsProps";
-import { Button, Checkbox, Stack } from "../ui";
+import { Button, Checkbox, Stack } from "#ui";
 import type { PageProps } from "./PageProps";
 
 type UpdateEmailProps = PageProps<"update-email.ftl"> & {

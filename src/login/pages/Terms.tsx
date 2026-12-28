@@ -1,5 +1,5 @@
 /** The terms and conditions the user must accept (terms.ftl), a required action. */
-import { Button, Stack, Text } from "../ui";
+import { Button, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function Terms(props: PageProps<"terms.ftl">) {

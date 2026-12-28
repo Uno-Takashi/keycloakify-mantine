@@ -4,7 +4,7 @@
  */
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
 import { useState } from "react";
-import { Button, Field, Radio, Stack, TextInput } from "../ui";
+import { Button, Field, Radio, Stack, TextInput } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginOtp(props: PageProps<"login-otp.ftl">) {

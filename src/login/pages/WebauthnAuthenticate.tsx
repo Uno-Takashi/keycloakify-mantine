@@ -4,7 +4,7 @@
  */
 import { useScript } from "keycloakify/login/pages/WebauthnAuthenticate.useScript";
 import { Fragment } from "react";
-import { Button, Icon, Link, Stack, Text } from "../ui";
+import { Button, Icon, Link, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function WebauthnAuthenticate(props: PageProps<"webauthn-authenticate.ftl">) {

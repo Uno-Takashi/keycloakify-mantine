@@ -1,6 +1,6 @@
 /** "Forgot your password?" (login-reset-password.ftl): asks for the username to send a reset link to. */
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
-import { Button, Field, Link, Stack, Text, TextInput } from "../ui";
+import { Button, Field, Link, Stack, Text, TextInput } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginResetPassword(props: PageProps<"login-reset-password.ftl">) {

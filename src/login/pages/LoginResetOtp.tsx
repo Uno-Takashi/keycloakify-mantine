@@ -3,7 +3,7 @@
  * credentials when the account has more than one.
  */
 import { useState } from "react";
-import { Button, Radio, Stack, Text } from "../ui";
+import { Button, Radio, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginResetOtp(props: PageProps<"login-reset-otp.ftl">) {

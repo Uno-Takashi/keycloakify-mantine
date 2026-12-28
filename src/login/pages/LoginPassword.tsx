@@ -5,7 +5,7 @@
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
 import { useScript } from "keycloakify/login/pages/LoginPassword.useScript";
 import { useState } from "react";
-import { Button, Field, Link, PasswordInput, Stack } from "../ui";
+import { Button, Field, Link, PasswordInput, Stack } from "#ui";
 import { PasskeyLogin } from "../components/PasskeyLogin";
 import type { PageProps } from "./PageProps";
 

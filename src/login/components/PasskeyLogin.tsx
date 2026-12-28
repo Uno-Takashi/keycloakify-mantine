@@ -1,5 +1,5 @@
 import type { I18n } from "../i18n";
-import { Button } from "../ui";
+import { Button } from "#ui";
 
 /**
  * "Sign in with a passkey" under a login form: the button and the forms Keycloak's script

@@ -16,7 +16,7 @@ import type {
     SelectProps,
     TextareaProps,
     TextInputProps
-} from "../ui-contract";
+} from "../../src/login/ui-contract";
 import { Icon } from "./Icon";
 
 /** Mantine's own distance between an input and its description or error. */

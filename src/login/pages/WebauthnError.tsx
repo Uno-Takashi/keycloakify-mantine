@@ -2,7 +2,7 @@
  * A security key or passkey could not be used (webauthn-error.ftl): the browser refused,
  * the user cancelled or the time ran out. Offers to try again.
  */
-import { Button, Stack } from "../ui";
+import { Button, Stack } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function WebauthnError(props: PageProps<"webauthn-error.ftl">) {

@@ -2,7 +2,7 @@
  * "Page has expired" (login-page-expired.ftl), shown when a form of an outdated step is sent,
  * for example after the browser's back button; offers to restart or to continue the login.
  */
-import { Link, Text } from "../ui";
+import { Link, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginPageExpired(props: PageProps<"login-page-expired.ftl">) {

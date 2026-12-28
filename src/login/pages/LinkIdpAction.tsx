@@ -2,7 +2,7 @@
  * "Link your account with an identity provider?" (link-idp-action.ftl): shown when an application
  * asks Keycloak to link the signed-in account to an identity provider.
  */
-import { Button, Stack, Text } from "../ui";
+import { Button, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LinkIdpAction(props: PageProps<"link-idp-action.ftl">) {

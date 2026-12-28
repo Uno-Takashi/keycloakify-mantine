@@ -1,2 +1,11 @@
+# Each kit is a package of its own, so that two major versions of a component library can be installed side by side.
+packages:
+    - kits/*
+
+# One React for the pages and every kit.
+catalog:
+    react: ^19.3.1
+    react-dom: ^19.3.1
+
 allowBuilds:
     esbuild: true

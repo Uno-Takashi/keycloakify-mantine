@@ -2,7 +2,7 @@
  * The account is already linked to another account of the identity provider
  * (login-idp-link-confirm-override.ftl): shown to confirm that the new one replaces the link.
  */
-import { Button, Link, Stack, Text } from "../ui";
+import { Button, Link, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginIdpLinkConfirmOverride(props: PageProps<"login-idp-link-confirm-override.ftl">) {

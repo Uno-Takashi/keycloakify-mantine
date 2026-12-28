@@ -2,7 +2,7 @@
  * "We sent you an e-mail to link the accounts" (login-idp-link-email.ftl): shown while Keycloak waits
  * for the person to confirm, by e-mail, that the identity provider may be linked to their account.
  */
-import { Link, Stack, Text } from "../ui";
+import { Link, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginIdpLinkEmail(props: PageProps<"login-idp-link-email.ftl">) {

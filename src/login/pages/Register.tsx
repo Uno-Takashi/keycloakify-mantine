@@ -2,7 +2,7 @@
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
 import { useLayoutEffect, useState } from "react";
 import type { UserProfileFormFieldsComponent } from "../UserProfileFormFieldsProps";
-import { Button, Checkbox, Field, Link, Stack, Text } from "../ui";
+import { Button, Checkbox, Field, Link, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 type RegisterProps = PageProps<"register.ftl"> & {

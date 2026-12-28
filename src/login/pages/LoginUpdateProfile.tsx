@@ -4,7 +4,7 @@
  */
 import { useState } from "react";
 import type { UserProfileFormFieldsComponent } from "../UserProfileFormFieldsProps";
-import { Button, Stack } from "../ui";
+import { Button, Stack } from "#ui";
 import type { PageProps } from "./PageProps";
 
 type LoginUpdateProfileProps = PageProps<"login-update-profile.ftl"> & {

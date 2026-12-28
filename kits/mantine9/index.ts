@@ -1,8 +1,8 @@
 /**
- * The Mantine implementation of the UI contract (`../ui-contract.ts`).
+ * The Mantine implementation of the UI contract (`src/login/ui-contract.ts`).
  * This folder is the only place that imports `@mantine/core` and `@tabler/icons-react`.
  */
-import type { UiKit } from "../ui-contract";
+import type { UiKit } from "../../src/login/ui-contract";
 import { Button, ChoiceButton, IconButton, LinkButton } from "./buttons";
 import { Alert, Spinner } from "./feedback";
 import { Checkbox, Field, PasswordInput, Radio, Select, Textarea, TextInput } from "./fields";

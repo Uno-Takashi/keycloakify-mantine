@@ -6,7 +6,7 @@ import { useScript } from "keycloakify/login/pages/LoginUsername.useScript";
 import { useState } from "react";
 import { PasskeyLogin } from "../components/PasskeyLogin";
 import { SocialProviders } from "../components/SocialProviders";
-import { Button, Checkbox, Field, Link, Stack, Text, TextInput } from "../ui";
+import { Button, Checkbox, Field, Link, Stack, Text, TextInput } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LoginUsername(props: PageProps<"login-username.ftl">) {

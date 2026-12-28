@@ -1,0 +1,14 @@
+{
+    "name": "mantine9",
+    "private": true,
+    "description": "Mantine 9",
+    "license": "MIT",
+    "type": "module",
+    "dependencies": {
+        "@mantine/core": "^9.9.2",
+        "@mantine/hooks": "^9.9.2",
+        "@tabler/icons-react": "^3.62.0",
+        "react": "catalog:",
+        "react-dom": "catalog:"
+    }
+}

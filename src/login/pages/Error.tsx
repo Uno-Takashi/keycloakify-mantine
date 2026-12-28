@@ -1,6 +1,6 @@
 /** An error that ends the flow (error.ftl), for example an invalid or expired link. */
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
-import { Link, Stack, Text } from "../ui";
+import { Link, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 // Not named `Error`: that would shadow the global `Error` in this file.

@@ -16,7 +16,7 @@ import {
     PageShell,
     Stack,
     Text
-} from "./ui";
+} from "#ui";
 
 export default function Template(props: TemplateProps) {
     const {

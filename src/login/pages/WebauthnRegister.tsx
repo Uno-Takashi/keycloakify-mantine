@@ -3,7 +3,7 @@
  * or asks to, add one.
  */
 import { useScript } from "keycloakify/login/pages/WebauthnRegister.useScript";
-import { Button, Checkbox, Icon, Stack } from "../ui";
+import { Button, Checkbox, Icon, Stack } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function WebauthnRegister(props: PageProps<"webauthn-register.ftl">) {

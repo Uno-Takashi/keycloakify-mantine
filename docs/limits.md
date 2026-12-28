@@ -18,7 +18,7 @@ the end-to-end tests check the dark pages with axe's contrast rule switched on.
 ## Where the theme leaves Mantine's defaults
 
 Some of Mantine's colours stay under 4.5:1 for small text. The theme uses other shades of the same Mantine
-colours instead (`src/login/ui/theme.ts`, `src/login/ui/buttons.tsx`):
+colours instead (`kits/mantine9/theme.ts`, `kits/mantine9/buttons.tsx`):
 
 |                               | Mantine, light and dark                    | This theme         |
 | ----------------------------- | ------------------------------------------ | ------------------ |

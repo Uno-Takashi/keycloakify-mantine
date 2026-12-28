@@ -3,7 +3,7 @@
  * It is submitted as soon as it is on the page; the user only sees it for a moment.
  */
 import { useEffect, useState } from "react";
-import { Button, Stack, Text } from "../ui";
+import { Button, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function SamlPostForm(props: PageProps<"saml-post-form.ftl">) {

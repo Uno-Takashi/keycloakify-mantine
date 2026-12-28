@@ -3,7 +3,7 @@
  * or before the required actions of a link sent by an administrator.
  */
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
-import { Link, Stack, Text } from "../ui";
+import { Link, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function Info(props: PageProps<"info.ftl">) {

@@ -5,7 +5,7 @@ import {
     IconExclamationCircle,
     IconInfoCircle
 } from "@tabler/icons-react";
-import type { AlertProps, SpinnerProps, Tone } from "../ui-contract";
+import type { AlertProps, SpinnerProps, Tone } from "../../src/login/ui-contract";
 
 const tones = {
     success: { color: "green", Icon: IconCircleCheck },

@@ -2,7 +2,7 @@
  * The list of ways to sign in (select-authenticator.ftl): shown after "Try another way", when the
  * person may choose between several authenticators (password, one-time code, passkey, ...).
  */
-import { ChoiceButton, Stack } from "../ui";
+import { ChoiceButton, Stack } from "#ui";
 import type { PageProps } from "./PageProps";
 
 /** The icon of an authenticator, from the class Keycloak names for its kind. */

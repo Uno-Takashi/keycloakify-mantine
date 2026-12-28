@@ -2,7 +2,7 @@
  * Confirmation before signing out (logout-confirm.ftl), shown when the logout request
  * does not prove that it comes from the user's own application.
  */
-import { Button, Link, Stack, Text } from "../ui";
+import { Button, Link, Stack, Text } from "#ui";
 import type { PageProps } from "./PageProps";
 
 export default function LogoutConfirm(props: PageProps<"logout-confirm.ftl">) {

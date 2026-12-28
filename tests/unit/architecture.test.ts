@@ -23,7 +23,6 @@ const files = sourceFiles(loginDir).map(path => ({
     source: readFileSync(path, "utf8")
 }));
 
-const outsideUi = files.filter(file => !file.path.startsWith("ui/"));
 const pages = files.filter(
     file =>
         file.path.startsWith("pages/") &&
@@ -38,7 +37,7 @@ function importsOf(source: string): string[] {
 }
 
 describe("the component library has one door", () => {
-    test.each(outsideUi.map(file => [file.path, file] as const))("%s does not import it", (_path, file) => {
+    test.each(files.map(file => [file.path, file] as const))("%s does not import it", (_path, file) => {
         const forbidden = importsOf(file.source).filter(name => library.packages.test(name));
 
         expect(forbidden).toEqual([]);
@@ -48,7 +47,7 @@ describe("the component library has one door", () => {
 /** What a page may import, see specs/001-login-theme/contracts/page-porting.md. */
 const allowed = (name: string) =>
     name === "react" ||
-    name === "../ui" ||
+    name === "#ui" ||
     name === "../ui-contract" ||
     name === "./PageProps" ||
     name === "../UserProfileFormFieldsProps" ||
