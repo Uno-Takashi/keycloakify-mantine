@@ -7,7 +7,9 @@ const config: StorybookConfig = {
         name: "@storybook/react-vite",
         options: {}
     },
-    staticDirs: ["../public"],
+    // Not when building: Keycloakify's Vite plugin deletes the folder from the output while Storybook still copies it, and
+    // the build fails now and then. The script "build-storybook" copies it afterwards.
+    staticDirs: (_dirs, { configType }) => (configType === "DEVELOPMENT" ? ["../public"] : []),
     core: { disableTelemetry: true }
 };
 export default config;

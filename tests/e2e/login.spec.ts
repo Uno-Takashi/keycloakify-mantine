@@ -140,8 +140,8 @@ test("the password reset page keeps the look and answers", async ({ page }) => {
     await page.locator("#username").fill("alice");
     await page.getByRole("button", { name: "Submit" }).click();
 
-    // No mail server is configured: Keycloak answers with a page of the theme either way.
-    await expect(page.getByRole("alert")).toBeVisible();
+    // No mail server is configured. Keycloak 26 says so in an alert, older versions on the error page.
+    await expect(page.getByRole("alert").or(page.locator("#kc-error-message"))).toBeVisible();
 });
 
 test("changes the language, and does not split Japanese words", async ({ page }) => {

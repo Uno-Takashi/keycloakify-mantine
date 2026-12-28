@@ -24,15 +24,14 @@ loaded. Works in Chrome, Firefox and Safari.
 
 ## Use it
 
-1. Build the jar (Node.js 22 or later, pnpm, Java and Maven):
+1. Download the jar for your Keycloak from the [latest release](https://github.com/Uno-Takashi/keycloakify-mantine/releases/latest):
 
-    ```bash
-    pnpm install
-    pnpm build-keycloak-theme
-    ```
+    | Keycloak | File                                                                                                                                                                       |
+    | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | 26       | [keycloakify-mantine-for-keycloak-26.jar](https://github.com/Uno-Takashi/keycloakify-mantine/releases/latest/download/keycloakify-mantine-for-keycloak-26.jar)             |
+    | 22 to 25 | [keycloakify-mantine-for-keycloak-22-to-25.jar](https://github.com/Uno-Takashi/keycloakify-mantine/releases/latest/download/keycloakify-mantine-for-keycloak-22-to-25.jar) |
 
-2. Copy `dist_keycloak/keycloak-theme-for-kc-all-other-versions.jar` (Keycloak 26 and later; for 22 to 25 take
-   `keycloak-theme-for-kc-22-to-25.jar`) into `/opt/keycloak/providers/` and restart Keycloak.
+2. Copy it into `/opt/keycloak/providers/` and restart Keycloak.
 3. In the admin console: _Realm settings → Themes → Login theme → `mantine`_.
 
 See [docs/configuration.md](docs/configuration.md) for the settings and [docs/limits.md](docs/limits.md) for
@@ -40,11 +39,15 @@ what is not covered.
 
 ## Make it yours
 
+Needs Node.js 22 or later and pnpm; the jar also needs Java and Maven.
+
 ```bash
-pnpm dev                 # one page from mocked data: http://localhost:5173/?page=register.ftl
-pnpm storybook           # every state of every page
-pnpm check               # types, lint, format, unit tests
-pnpm test:e2e            # the jar in a real Keycloak (needs Docker)
+pnpm install
+pnpm dev                  # one page from mocked data: http://localhost:5173/?page=register.ftl
+pnpm storybook            # every state of every page
+pnpm check                # types, lint, format, unit tests
+pnpm build-keycloak-theme # the jars, in dist_keycloak/
+pnpm test:e2e             # the jar in a real Keycloak (needs Docker)
 ```
 
 Pages live in `src/login/pages/` and only use the components of `src/login/ui/`, which is the one place that

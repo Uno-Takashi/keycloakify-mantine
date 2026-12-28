@@ -5,6 +5,8 @@ import { settingNames } from "./src/login/settings.ts";
 
 // https://vite.dev/config/
 export default defineConfig({
+    // The jar contains other people's code: their licences go with it.
+    build: { license: { fileName: "third-party-licenses.md" } },
     plugins: [
         react(),
         keycloakify({
