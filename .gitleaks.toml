@@ -4,3 +4,17 @@
 
 [extend]
 useDefault = true
+
+# The stories are Keycloakify's own, copied by scripts/sync-stories.mjs. Their sample values are public in Keycloakify.
+[[allowlists]]
+description = "Keycloakify's sample reCAPTCHA site key in the Register stories (a site key is public by design)"
+regexes = ['''6LfQHvApAAAAAE73SYTd5vS0lB1Xr7zdiQ-6iBVa''']
+
+[[allowlists]]
+description = "Keycloakify's sample ids of authentication executions in the SelectAuthenticator stories"
+regexTarget = "line"
+regexes = ['''authExecId: "[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}"''']
+
+[[allowlists]]
+description = "An import path of Keycloakify in the page porting contract"
+regexes = ['''keycloakify/lib/kcSanitize''']
