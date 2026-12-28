@@ -152,13 +152,20 @@ jobs:
               with:
                   name: keycloak-theme-${{ matrix.kit }}
                   path: dist_keycloak
-            - env:
-                  BROWSER: ${{ matrix.browser }}
-              run: pnpm exec playwright install --with-deps "$BROWSER"
-            - env:
+            # Playwright's image has the browsers and their libraries; installing them took up to 20 minutes.
+            - name: End-to-end tests
+              env:
                   BROWSER: ${{ matrix.browser }}
                   E2E_KEYCLOAK_IMAGE: ${{ matrix.keycloak != '26' && format('quay.io/keycloak/keycloak:{0}', matrix.keycloak) || '' }}
-              run: pnpm test:e2e --project="$BROWSER"
+              run: |
+                  version="$(jq -r .version node_modules/@playwright/test/package.json)"
+                  docker pull --quiet "mcr.microsoft.com/playwright:v$version-noble" &
+                  node tests/e2e/servers.ts up
+                  wait
+                  docker run --rm --network host --ipc host --user "$(id -u):$(id -g)" \
+                      -e HOME=/tmp -e CI -e GITHUB_ACTIONS -e UI_KIT -e E2E_KEYCLOAK_RUNNING=1 \
+                      -v "$PWD:$PWD" -w "$PWD" "mcr.microsoft.com/playwright:v$version-noble" \
+                      node_modules/.bin/playwright test --project="$BROWSER"
             - if: ${{ !cancelled() }}
               uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
               with:
