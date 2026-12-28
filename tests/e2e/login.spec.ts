@@ -219,6 +219,8 @@ for (const colorScheme of ["light", "dark"] as const) {
         page
     }) => {
         await page.emulateMedia({ colorScheme });
+        // The page follows the system a moment later: axe must not look at the scheme before.
+        await expect.poll(() => page.evaluate(isDark)).toBe(colorScheme === "dark");
 
         const check = async () => expect(await violations(page, { withContrast })).toEqual([]);
 
