@@ -111,7 +111,13 @@ export default function Template(props: TemplateProps) {
             >
                 <Stack gap="lg">
                     <Stack as="section" gap="sm">
-                        {auth !== undefined && auth.showUsername && !auth.showResetCredentials ? (
+                        {/* Always the heading of the page, also above the name of the user
+                            who is signing in: a page without a first-level heading is hard
+                            to find one's way in with a screen reader. */}
+                        <Heading id="kc-page-title" level={1}>
+                            {headerNode ?? msgStr("loginTitle", realmName)}
+                        </Heading>
+                        {auth !== undefined && auth.showUsername && !auth.showResetCredentials && (
                             <Stack id="kc-username" direction="row" gap="sm" align="center" wrap>
                                 <Text id="kc-attempted-username" strong>
                                     {auth.attemptedUsername}
@@ -120,11 +126,6 @@ export default function Template(props: TemplateProps) {
                                     <Icon name="restart" /> {msg("restartLoginTooltip")}
                                 </Link>
                             </Stack>
-                        ) : (
-                            // A page without a title of its own still needs the heading of the page.
-                            <Heading id="kc-page-title" level={1}>
-                                {headerNode ?? msgStr("loginTitle", realmName)}
-                            </Heading>
                         )}
                         {displayRequiredFields && (
                             <Text tone="muted" size="sm">

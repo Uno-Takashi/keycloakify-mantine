@@ -6,7 +6,7 @@
  *     node tests/e2e/servers.ts down
  *
  * For running the tests somewhere without Docker (the Playwright container), and for
- * looking at the theme in a browser: http://localhost:18080/realms/e2e/account/
+ * looking at the theme in a browser; `up` prints the addresses.
  */
 import { servers, startKeycloak, stopKeycloak } from "./keycloak.ts";
 

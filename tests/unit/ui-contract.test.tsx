@@ -150,6 +150,23 @@ describe("Field and inputs", () => {
         expect(error?.getAttribute("aria-live")).toBe("polite");
     });
 
+    test("a field without a control of its own is a group named by its label", () => {
+        renderInTheme(
+            <Field label="Favourite pet" required>
+                <Radio id="pet-cat" name="pet" value="cat">
+                    Cat
+                </Radio>
+                <Radio id="pet-dog" name="pet" value="dog">
+                    Dog
+                </Radio>
+            </Field>
+        );
+
+        const group = screen.getByRole("group", { name: /Favourite pet/ });
+
+        expect(within(group).getAllByRole("radio")).toHaveLength(2);
+    });
+
     test("a hidden field keeps its control in the form", () => {
         renderInTheme(
             <form aria-label="form">

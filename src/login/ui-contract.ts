@@ -24,7 +24,10 @@ export type Gap = "none" | "xs" | "sm" | "md" | "lg";
 export type ThemeSettings = {
     /** A CSS colour, or `undefined` for the library's own primary colour. */
     primaryColor: string | undefined;
-    /** Corner radius in pixels, or `undefined` for the library's own radius. */
+    /**
+     * Corner radius of buttons and fields in pixels, or `undefined` for the library's own.
+     * A library with a scale of radii derives the others from it.
+     */
     radius: number | undefined;
     logoUrl: string | undefined;
     /** Logo for the dark scheme. Falls back to `logoUrl`. */
@@ -163,6 +166,12 @@ export type LinkProps = {
     children: ReactNode;
 };
 
+/**
+ * A label, its control, and the texts that belong to it.
+ *
+ * Without `htmlFor` but with a `label`, the field is a group of controls (radio buttons,
+ * checkboxes, several values of one attribute): it has the role `group` and the label names it.
+ */
 export type FieldProps = {
     /** `id` of the control, for the label. Leave out for a group of controls. */
     htmlFor?: string;
@@ -312,8 +321,9 @@ export type IconButtonProps = {
 };
 
 /**
- * The control that opens the menu has the id `kc-current-locale-link`; the entries are links
- * with `role="menuitem"` and the ids `language-1`, `language-2`, ... inside a `role="menu"`.
+ * The control that opens the menu has the id `kc-current-locale-link`. Inside a `role="menu"`,
+ * every language is a `role="menuitem"` that is, or contains, a link with the id
+ * `language-1`, `language-2`, ... and the `lang` of the language.
  */
 export type LocaleMenuProps = {
     /** Accessible name of the menu ("Languages"). */

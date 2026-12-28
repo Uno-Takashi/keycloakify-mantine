@@ -59,7 +59,11 @@ const stories = Object.values(index.entries)
     .filter(entry => entry.type === "story")
     .filter(entry => options.filter === undefined || entry.id.includes(options.filter));
 
-await rm(outDir, { recursive: true, force: true });
+// With a filter the other pictures of an earlier run stay.
+if (options.filter === undefined) {
+    await rm(outDir, { recursive: true, force: true });
+}
+
 await mkdir(outDir, { recursive: true });
 
 const browser = await chromium.launch();

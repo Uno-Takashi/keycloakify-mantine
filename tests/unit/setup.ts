@@ -16,7 +16,7 @@ if (typeof window.matchMedia !== "function") {
         }) satisfies MediaQueryList;
 }
 
-// Ant Design measures elements it cannot measure in jsdom.
+// Component libraries measure elements, which jsdom cannot.
 class ResizeObserverStub {
     observe() {}
     unobserve() {}
