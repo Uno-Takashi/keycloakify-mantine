@@ -1,0 +1,73 @@
+{
+    "name": "keycloakify-mantine",
+    // A general-purpose Ubuntu image; every tool comes from a feature.
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu26.04",
+
+    // Bind the host's ~/.claude and ~/.config/gh so Claude Code and gh stay signed in across rebuilds.
+    // A bind source that does not exist breaks the mount, so create them before the first start.
+    "initializeCommand": "mkdir -p node_modules \"${localEnv:HOME}/.claude\" \"${localEnv:HOME}/.config/gh\"",
+    "mounts": [
+        "source=${localEnv:HOME}/.claude,target=/home/vscode/.claude,type=bind,consistency=cached",
+        "source=${localEnv:HOME}/.config/gh,target=/home/vscode/.config/gh,type=bind,consistency=cached",
+        // The container's own packages and browsers: the host's are for another system.
+        "source=keycloakify-mantine-node-modules,target=${containerWorkspaceFolder}/node_modules,type=volume",
+        "source=keycloakify-mantine-pnpm-store,target=/home/vscode/.local/share/pnpm,type=volume",
+        "source=keycloakify-mantine-playwright,target=/home/vscode/.cache/ms-playwright,type=volume"
+    ],
+
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2": {
+            "installZsh": true,
+            "configureZshAsDefaultShell": false,
+            "installOhMyZsh": false,
+            "upgradePackages": false,
+            "username": "vscode"
+        },
+        "ghcr.io/devcontainers/features/git:1": {},
+        "ghcr.io/devcontainers/features/github-cli:1": {},
+        "ghcr.io/devcontainers/features/node:2": {
+            "version": "lts"
+        },
+        // Keycloakify packs the theme into a jar with Maven.
+        "ghcr.io/devcontainers/features/java:1": {
+            "version": "lts",
+            "installMaven": true
+        },
+        // The end-to-end tests start Keycloak with the host's Docker.
+        "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {},
+        "ghcr.io/anthropics/devcontainer-features/claude-code:1": {},
+        // The host's Claude settings run commands through rtk.
+        "ghcr.io/jsburckhardt/devcontainer-features/rtk:1": {}
+    },
+    "overrideFeatureInstallOrder": [
+        "ghcr.io/devcontainers/features/common-utils",
+        "ghcr.io/devcontainers/features/git",
+        "ghcr.io/devcontainers/features/node",
+        "ghcr.io/devcontainers/features/java",
+        "ghcr.io/devcontainers/features/github-cli",
+        "ghcr.io/devcontainers/features/docker-outside-of-docker",
+        "ghcr.io/jsburckhardt/devcontainer-features/rtk",
+        "ghcr.io/anthropics/devcontainer-features/claude-code"
+    ],
+
+    "remoteUser": "vscode",
+    "updateRemoteUserUID": true,
+    "postCreateCommand": "bash .devcontainer/post-create.sh",
+    "waitFor": "postCreateCommand",
+    // Vite, Storybook, and the two Keycloak servers of the end-to-end tests.
+    "forwardPorts": [5173, 6006, 18090, 18091],
+
+    "containerEnv": {
+        "CLAUDE_CONFIG_DIR": "/home/vscode/.claude"
+    },
+
+    "customizations": {
+        "vscode": {
+            "extensions": ["oxc.oxc-vscode", "anthropic.claude-code", "editorconfig.editorconfig"],
+            "settings": {
+                "editor.defaultFormatter": "oxc.oxc-vscode",
+                "editor.formatOnSave": true
+            }
+        }
+    }
+}
