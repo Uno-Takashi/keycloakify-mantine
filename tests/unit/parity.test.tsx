@@ -4,6 +4,7 @@
  * its scripts and end-to-end tests rely on must not.
  */
 import { render, waitFor } from "@testing-library/react";
+import { fetchMessages_defaultSet } from "keycloakify/login/i18n/messages_defaultSet";
 import { describe, expect, test } from "vitest";
 import KcPage from "../../src/login/KcPage";
 import type { KcContext } from "../../src/login/KcContext";
@@ -43,6 +44,9 @@ async function describeRendered(
     kcContext: KcContext,
     options: { withSubmitValues: boolean }
 ): Promise<PageSignature> {
+    // Until its translations have arrived a page shows English, for longer on a slow machine than the check below looks.
+    await fetchMessages_defaultSet(kcContext.locale?.currentLanguageTag ?? "en");
+
     const { container, unmount } = render(<Page kcContext={kcContext} />);
 
     // The page and its translations are loaded lazily.
