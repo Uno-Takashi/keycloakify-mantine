@@ -24,12 +24,13 @@ loaded. Works in Chrome, Firefox and Safari.
 
 ## Use it
 
-1. Download the jar for your Keycloak from the [latest release](https://github.com/Uno-Takashi/keycloakify-mantine/releases/latest):
+1. Download the jar for your version of Keycloak from the
+   [latest release](https://github.com/Uno-Takashi/keycloakify-mantine/releases/latest):
 
-    | Keycloak | File                                                                                                                                                                       |
-    | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-    | 26       | [keycloakify-mantine-for-keycloak-26.jar](https://github.com/Uno-Takashi/keycloakify-mantine/releases/latest/download/keycloakify-mantine-for-keycloak-26.jar)             |
-    | 22 to 25 | [keycloakify-mantine-for-keycloak-22-to-25.jar](https://github.com/Uno-Takashi/keycloakify-mantine/releases/latest/download/keycloakify-mantine-for-keycloak-22-to-25.jar) |
+    | Mantine | Keycloak | File                                                                                                                                                                         |
+    | ------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | 9       | 26       | [keycloakify-mantine9-for-keycloak-26.jar](https://github.com/Uno-Takashi/keycloakify-mantine/releases/latest/download/keycloakify-mantine9-for-keycloak-26.jar)             |
+    | 9       | 22 to 25 | [keycloakify-mantine9-for-keycloak-22-to-25.jar](https://github.com/Uno-Takashi/keycloakify-mantine/releases/latest/download/keycloakify-mantine9-for-keycloak-22-to-25.jar) |
 
 2. Copy it into `/opt/keycloak/providers/` and restart Keycloak.
 3. In the admin console: _Realm settings → Themes → Login theme → `mantine`_.
