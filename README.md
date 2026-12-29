@@ -57,6 +57,16 @@ Pages live in `src/login/pages/` and only use the components of `kits/mantine9/`
 imports Mantine. To change the look, change the kit; to change a page, change the page.
 [docs/development.md](docs/development.md) explains the structure and the checks.
 
+## Other component libraries
+
+The same login theme, with the same settings, in the look of:
+
+- [Ant Design](https://github.com/Uno-Takashi/keycloakify-antd)
+- [Bootstrap](https://github.com/Uno-Takashi/keycloakify-bootstrap)
+- [Chakra UI](https://github.com/Uno-Takashi/keycloakify-chakra)
+- [daisyUI](https://github.com/Uno-Takashi/keycloakify-daisyui)
+- [Basecoat](https://github.com/Uno-Takashi/keycloakify-basecoat)
+
 ## Licence
 
 [MIT](LICENSE). Brand marks of identity providers come from [Simple Icons](https://simpleicons.org/) (CC0) and
