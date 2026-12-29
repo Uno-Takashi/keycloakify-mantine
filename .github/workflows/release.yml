@@ -39,9 +39,11 @@ jobs:
             - name: Name the files after the UI kit
               run: |
                   mkdir release
-                  for dir in built/keycloak-theme-*/; do
-                      kit="$(basename "$dir")"
-                      kit="${kit#keycloak-theme-}"
+                  for path in kits/*/; do
+                      kit="$(basename "$path")"
+                      # download-artifact makes a folder for each artifact, but none when there is only one.
+                      dir="built/keycloak-theme-$kit"
+                      [ -d "$dir" ] || dir=built
                       mv "$dir/keycloak-theme-for-kc-all-other-versions.jar" "release/keycloakify-$kit-for-keycloak-26.jar"
                       mv "$dir/keycloak-theme-for-kc-22-to-25.jar" "release/keycloakify-$kit-for-keycloak-22-to-25.jar"
                   done
